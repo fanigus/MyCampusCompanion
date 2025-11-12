@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_main" app:startDestination="@id/nav_news">
+
+    <fragment android:id="@+id/nav_news" android:name="com.example.mycampuscompanion.ui.news.NewsFragment"/>
+    <fragment android:id="@+id/nav_directory" android:name="com.example.mycampuscompanion.ui.directory.DirectoryFragment"/>
+    <fragment
+        android:id="@+id/nav_map"
+        android:name="com.example.mycampuscompanion.ui.map.OsmMapFragment"
+        android:label="Carte" />
+    <fragment
+        android:id="@+id/nav_report"
+        android:name="com.example.mycampuscompanion.ui.report.ReportFragment"
+        android:label="Signalement" />
+    <fragment
+        android:id="@+id/nav_report_history"
+        android:name="com.example.mycampuscompanion.ui.report.ReportHistoryFragment"
+        android:label="Historique" />
+
+    <fragment
+        android:id="@+id/nav_report_detail"
+        android:name="com.example.mycampuscompanion.ui.report.ReportDetailFragment"
+        android:label="Détail" />
+</navigation>

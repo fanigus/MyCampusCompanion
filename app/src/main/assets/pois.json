@@ -1,0 +1,23 @@
+[
+  {
+    "title": "ESATIC - Accueil",
+    "snippet": "Point d'information",
+    "lat": 5.290696,
+    "lng": -3.998793,
+    "category": "Administration"
+  },
+  {
+    "title": "Restaurant",
+    "snippet": "Restaurant du campus",
+    "lat": 5.290016,
+    "lng": -3.998214,
+    "category": "Sécurité"
+  },
+  {
+    "title": "Bibliothèque",
+    "snippet": "Ressources & prêt",
+    "lat": 5.290904,
+    "lng": -3.998160,
+    "category": "Services"
+  }
+]

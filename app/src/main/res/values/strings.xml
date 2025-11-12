@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MyCampus Companion</string>
+    <string name="google_maps_key">PASTE_YOUR_MAPS_API_KEY_HERE</string>
+</resources>

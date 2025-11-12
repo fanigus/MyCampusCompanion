@@ -1,0 +1,9 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_news" android:title="Actualités" android:icon="@drawable/news_icon"/>
+    <item android:id="@+id/nav_directory" android:title="Annuaire" android:icon="@drawable/contact_icon"/>
+    <item android:id="@+id/nav_map" android:title="Carte" android:icon="@drawable/map_icon"/>
+    <item
+        android:id="@+id/nav_report"
+        android:icon="@drawable/report_icon"
+    android:title="Signaler" />
+</menu>

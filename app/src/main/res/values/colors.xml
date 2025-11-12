@@ -1,0 +1,18 @@
+<resources>
+    <!-- Couleurs principales de l'application -->
+    <color name="colorPrimary">#0455A2</color> <!-- Bleu principal -->
+    <color name="colorPrimaryDark">#033D78</color> <!-- Bleu foncé -->
+    <color name="colorAccent">#FCD23C</color> <!-- Jaune accent -->
+    <color name="colorBackground">#FFFFFF</color> <!-- Fond clair -->
+    <color name="colorText">#000000</color> <!-- Texte noir -->
+    <color name="colorGrayLight">#F5F5F5</color>
+    <color name="colorGrayDark">#444444</color>
+    <color name="red">#F00020</color>
+    <color name="green">#008000</color>
+
+
+    <!-- Couleurs du BottomNavigation -->
+    <color name="bottom_nav_background">#FFFFFF</color>
+    <color name="bottom_nav_icon_active">#0455A2</color>
+    <color name="bottom_nav_icon_inactive">#999999</color>
+</resources>

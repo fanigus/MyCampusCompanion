@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Scolarité ESATIC",
+    "role": "Bureau des inscriptions",
+    "phone": "+225 0102030405",
+    "email": "scolarite@esatic.ci"
+  },
+  {
+    "name": "Sécurité Campus",
+    "role": "Urgence / Accueil",
+    "phone": "+225 0708091011",
+    "email": "securite@esatic.ci"
+  },
+  {
+    "name": "Bibliothèque",
+    "role": "Service de prêt",
+    "phone": "+225 0147852369",
+    "email": "biblio@esatic.ci"
+  },
+  {
+    "name": "Maintenance IT",
+    "role": "Support technique",
+    "phone": "+225 0525363636",
+    "email": "support@esatic.ci"
+  },
+  {
+    "name": "Direction",
+    "role": "Secrétariat",
+    "phone": "+225 0101223344",
+    "email": "direction@esatic.ci"
+  },
+  {
+    "name": "Infirmerie",
+    "role": "Santé",
+    "phone": "+225 0177889900",
+    "email": "infirmerie@esatic.ci"
+  }
+]
